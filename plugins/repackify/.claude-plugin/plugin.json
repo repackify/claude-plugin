@@ -1,0 +1,21 @@
+{
+  "name": "repackify",
+  "displayName": "Repackify",
+  "version": "0.2.0",
+  "description": "Search packaging supply, check Repackify market prices, request quotes, and work your Repackify orders, quotes and listings.",
+  "author": {
+    "name": "Repackify",
+    "url": "https://www.repackify.com"
+  },
+  "homepage": "https://www.repackify.com/resources/using-repackify/connect-claude",
+  "license": "MIT",
+  "keywords": [
+    "packaging",
+    "pallets",
+    "price-index",
+    "quotes",
+    "orders"
+  ],
+  "privacyPolicyUrl": "https://www.repackify.com/privacy-policy",
+  "repository": "https://github.com/repackify/claude-plugin"
+}

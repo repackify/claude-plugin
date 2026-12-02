@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "repackify": {
+      "type": "http",
+      "url": "https://actions.repackify.com/api/mcp",
+      "headers": {
+        "X-Repackify-Client": "plugin/claude/0.2.0"
+      }
+    }
+  }
+}

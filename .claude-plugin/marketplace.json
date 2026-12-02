@@ -1,0 +1,15 @@
+{
+  "name": "repackify",
+  "description": "Repackify's plugin for Claude: packaging supply, market prices, quotes, orders and listings.",
+  "owner": {
+    "name": "Repackify",
+    "url": "https://www.repackify.com"
+  },
+  "plugins": [
+    {
+      "name": "repackify",
+      "source": "./plugins/repackify",
+      "description": "Search packaging supply, check Repackify market prices, request quotes, and work your Repackify orders, quotes and listings."
+    }
+  ]
+}
