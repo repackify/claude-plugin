@@ -9,6 +9,13 @@ Public listings and national and state benchmarks are available without signing 
 - [Privacy](https://www.repackify.com/privacy-policy)
 - [License](LICENSE)
 
+## Add in Claude as a connector
+
+In Claude's connector settings, choose **Add custom connector** and enter `https://actions.repackify.com/api/mcp`.
+
+- **Authentication:** choose **Sign in when needed**. Claude preselects **No sign-in** because browsing works without an account; left there, Claude never offers sign-in and the account tools stay closed. The first time you ask for something on your account, Claude asks you to sign in to Repackify.
+- **Request headers:** leave empty. The connector needs none.
+
 ## Install in Claude Code
 
 ```text

@@ -1,7 +1,7 @@
 {
   "name": "repackify",
   "displayName": "Repackify",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Search packaging supply, check Repackify market prices, request quotes, and work your Repackify orders, quotes and listings.",
   "author": {
     "name": "Repackify",
