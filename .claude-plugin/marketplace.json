@@ -9,7 +9,7 @@
     {
       "name": "repackify",
       "source": "./plugins/repackify",
-      "description": "Search packaging supply, check Repackify market prices, request quotes, and work your Repackify orders, quotes and listings."
+      "description": "Find packaging, compare prices, request quotes and track orders. Sign in to work with the records and actions available to your Repackify account."
     }
   ]
 }
