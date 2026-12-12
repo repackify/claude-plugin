@@ -9,6 +9,8 @@ Public listings and national and state benchmarks are available without signing 
 - [Privacy](https://www.repackify.com/privacy-policy)
 - [License](LICENSE)
 
+Customers and Repackify teammates use the same connection. Sign in with your own account and refresh the tools after changing accounts. Claude only sees the actions your role allows. Review the details before confirming a change.
+
 ## Add in Claude as a connector
 
 In Claude's connector settings, choose **Add custom connector** and enter `https://actions.repackify.com/api/mcp`.
